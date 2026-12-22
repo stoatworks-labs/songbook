@@ -63,6 +63,7 @@ src/lib/doc/diagrams.ts        shared diagram helpers (SVG paths, the column flo
 src/lib/doc/render-pdf.ts      pdf-lib renderer; render-html.ts writes one self-contained page
 src/lib/glossary.ts            the glossary chapter; csv.ts and labels.ts beside them
 src-tauri/src/lib.rs           Tauri commands: library, import, devices, convert, companion, sync
+src-tauri/crates/permissions        vendored from av-launcher: the macOS permission check at launch. Don't edit here.
 src-tauri/crates/songbook-model     Show, diff, summary, ids
 src-tauri/crates/songbook-ah        midi.rs (wire codec), sq.rs (images + NRPN tables), dlive.rs (archive + channel tables), import.rs, live.rs
 src-tauri/crates/songbook-yamaha    mbdf.rs, mms.rs, scene.rs (MBDF → Show), clf.rs, scp.rs (protocol + client + pull/push), dict/*.txt

@@ -64,6 +64,9 @@ npm run app:build    # release bundle for this platform
 Point a browser tab at the Vite dev server instead and you get a demo with two example shows in
 memory. Every screen works, but files and desks need the desktop app (or Songbook Lite).
 
+On a Mac, Songbook asks for local network access when you add your first desk. If you said no, turn
+it back on in **System Settings → Privacy & Security → Local Network**; files work without it.
+
 ## Status
 
 What's been checked, and against what:

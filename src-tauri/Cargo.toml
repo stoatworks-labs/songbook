@@ -14,6 +14,7 @@ crate-type = ["staticlib", "cdylib", "rlib"]
 
 [workspace]
 members = [
+  "crates/permissions",
   "crates/songbook-model",
   "crates/songbook-ah",
   "crates/songbook-yamaha",
@@ -43,6 +44,7 @@ flate2 = "1"
 tauri-build = { version = "2", features = [] }
 
 [dependencies]
+permissions = { path = "crates/permissions" }
 songbook-model = { path = "crates/songbook-model" }
 songbook-ah = { path = "crates/songbook-ah" }
 songbook-yamaha = { path = "crates/songbook-yamaha" }

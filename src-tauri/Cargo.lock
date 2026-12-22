@@ -2443,6 +2443,13 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "9b4f627cb1b25917193a259e49bdad08f671f8d9708acfd5fe0a8c1455d87220"
 
 [[package]]
+name = "permissions"
+version = "0.1.0"
+dependencies = [
+ "cc",
+]
+
+[[package]]
 name = "phf"
 version = "0.14.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -3119,6 +3126,7 @@ name = "songbook"
 version = "0.1.0"
 dependencies = [
  "base64 0.23.1",
+ "permissions",
  "serde",
  "serde_json",
  "songbook-ah",
